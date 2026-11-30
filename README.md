@@ -93,7 +93,7 @@ I'm show, a developer in Shanghai working at TikTok. I build almost everything i
 ### Recent releases
 
 <!-- recent-releases:start -->
-- [cli 0.4.0](https://github.com/skill-cli/cli/releases/tag/v0.4.0) - 2026-10-28
+- [cli 0.5.0](https://github.com/skill-cli/cli/releases/tag/v0.5.0) - 2026-11-29
 - [swift-benchmark 0.3.0](https://github.com/swift-library/swift-benchmark/releases/tag/v0.3.0) - 2026-10-27
 - [swift-codex 0.5.3](https://github.com/swift-library/swift-codex/releases/tag/v0.5.3) - 2026-10-25
 - [swift-interface-distiller 0.4.0](https://github.com/swift-library/swift-interface-distiller/releases/tag/v0.4.0) - 2026-10-24
