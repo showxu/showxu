@@ -93,12 +93,12 @@ I'm show, a developer in Shanghai working at TikTok. I build almost everything i
 ### Recent releases
 
 <!-- recent-releases:start -->
-- [skills 0.1.8](https://github.com/showxu/skills/releases/tag/v0.1.8) - 2026-11-30
-- [skills 0.1.3](https://github.com/swift-library/skills/releases/tag/v0.1.3) - 2026-11-30
-- [cli 0.5.0](https://github.com/skill-cli/cli/releases/tag/v0.5.0) - 2026-11-29
-- [swift-benchmark 0.3.0](https://github.com/swift-library/swift-benchmark/releases/tag/v0.3.0) - 2026-10-27
-- [swift-codex 0.5.3](https://github.com/swift-library/swift-codex/releases/tag/v0.5.3) - 2026-10-25
-- [swift-interface-distiller 0.4.0](https://github.com/swift-library/swift-interface-distiller/releases/tag/v0.4.0) - 2026-10-24
+- [computer-mcp 0.1.0](https://github.com/computer-mcp/computer-mcp/releases/tag/v0.1.0) - 2026-12-04
+- [swift-acp 0.1.0](https://github.com/swift-library/swift-acp/releases/tag/v0.1.0) - 2026-12-04
+- [plugin-swift-format 0.1.0](https://github.com/computer-mcp/plugin-swift-format/releases/tag/v0.1.0) - 2026-12-04
+- [plugin-cursor 0.1.0](https://github.com/computer-mcp/plugin-cursor/releases/tag/v0.1.0) - 2026-12-04
+- [plugin-claude 0.1.0](https://github.com/computer-mcp/plugin-claude/releases/tag/v0.1.0) - 2026-12-04
+- [plugin-trae 0.1.0](https://github.com/computer-mcp/plugin-trae/releases/tag/v0.1.0) - 2026-12-04
 <!-- recent-releases:end -->
 
 More releases on [swift-library](https://github.com/swift-library) and [computer-mcp](https://github.com/computer-mcp).
