@@ -93,12 +93,12 @@ I'm show, a developer in Shanghai working at TikTok. I build almost everything i
 ### Recent releases
 
 <!-- recent-releases:start -->
+- [swift-sfsymbol 0.1.1](https://github.com/swift-library/swift-sfsymbol/releases/tag/v0.1.1) - 2026-12-17
 - [computer-mcp 0.2.0](https://github.com/computer-mcp/computer-mcp/releases/tag/v0.2.0) - 2026-12-16
 - [cli 0.5.1](https://github.com/skill-cli/cli/releases/tag/v0.5.1) - 2026-12-14
 - [swift-acp 0.1.1](https://github.com/swift-library/swift-acp/releases/tag/v0.1.1) - 2026-12-04
 - [plugin-swift-format 0.1.0](https://github.com/computer-mcp/plugin-swift-format/releases/tag/v0.1.0) - 2026-12-04
 - [plugin-cursor 0.1.0](https://github.com/computer-mcp/plugin-cursor/releases/tag/v0.1.0) - 2026-12-04
-- [plugin-claude 0.1.0](https://github.com/computer-mcp/plugin-claude/releases/tag/v0.1.0) - 2026-12-04
 <!-- recent-releases:end -->
 
 More releases on [swift-library](https://github.com/swift-library) and [computer-mcp](https://github.com/computer-mcp).
