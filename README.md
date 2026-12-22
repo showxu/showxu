@@ -93,12 +93,7 @@ I'm show, a developer in Shanghai working at TikTok. I build almost everything i
 ### Recent releases
 
 <!-- recent-releases:start -->
-- [computer-mcp 0.2.0](https://github.com/computer-mcp/computer-mcp/releases/tag/v0.2.0) - 2026-12-16
-- [plugin-swift-format 0.1.0](https://github.com/computer-mcp/plugin-swift-format/releases/tag/v0.1.0) - 2026-12-04
-- [plugin-cursor 0.1.0](https://github.com/computer-mcp/plugin-cursor/releases/tag/v0.1.0) - 2026-12-04
-- [plugin-claude 0.1.0](https://github.com/computer-mcp/plugin-claude/releases/tag/v0.1.0) - 2026-12-04
-- [plugin-trae 0.1.0](https://github.com/computer-mcp/plugin-trae/releases/tag/v0.1.0) - 2026-12-04
-- [plugin-codex 0.1.0](https://github.com/computer-mcp/plugin-codex/releases/tag/v0.1.0) - 2026-12-04
+- [objc4 objc4-787.1](https://github.com/showxu/objc4/releases/tag/objc4-787.1) - 2020-11-21
 <!-- recent-releases:end -->
 
 More releases on [swift-library](https://github.com/swift-library) and [computer-mcp](https://github.com/computer-mcp).
